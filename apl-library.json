@@ -1,0 +1,20 @@
+{
+  "name": "wam2layers",
+  "package": "wam2layers",
+  "version": "1.0.0",
+  "title": "مكتبة wam2layers — مكتبة wam2layers للغة APL للغة APL",
+  "description": "مكتبة wam2layers للغة APL. كلمات عربية للغة APL تلف حزمة wam2layers.",
+  "entry": "wam2layers_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "wam2layers"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "wam2layers"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-wam2layers"
+}
